@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>厂房地面能承重多少？租厂房地坪荷载指南 - 厂房出租.com</title>
+    <meta name="description" content="厂房地面能承重多少？讲清楼面2.0kN/㎡、机械厂房地面10-30kN/㎡标准、叉车上楼与货架荷载核算、地坪选型，附验厂5步与10条避坑。">
+    <meta name="keywords" content="厂房地面承重,厂房楼面荷载,厂房地坪,地面承重标准,叉车上楼,货架承重,金刚砂地坪,环氧地坪,厂房承重检测,工业厂房荷载">
+    <link rel="canonical" href="https://厂房出租.com/article-86.html">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; color: #333; line-height: 1.8; background: #f5f7fa; }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+        .header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 100; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+        .logo { font-size: 22px; font-weight: 700; color: #1a56db; }
+        .logo span { color: #f59e0b; }
+        .back-link { font-size: 14px; color: #1a56db; }
+
+        .article-wrap { background: #fff; margin: 30px 0; padding: 40px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+        .article-tag { display: inline-block; padding: 3px 10px; background: #ffedd5; color: #9a3412; font-size: 12px; border-radius: 4px; margin-bottom: 14px; }
+        .article-wrap h1 { font-size: 26px; color: #1f2937; line-height: 1.4; margin-bottom: 14px; }
+        .article-meta { font-size: 13px; color: #9ca3af; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+        .article-wrap h2 { font-size: 20px; color: #1a56db; margin: 30px 0 12px; padding-left: 10px; border-left: 4px solid #1a56db; }
+        .article-wrap h3 { font-size: 17px; color: #1f2937; margin: 22px 0 10px; }
+        .article-wrap p { margin-bottom: 14px; color: #444; }
+        .article-wrap ul, .article-wrap ol { margin: 10px 0 16px 24px; }
+        .article-wrap li { margin-bottom: 8px; color: #444; }
+        .article-wrap strong { color: #1f2937; }
+        .article-wrap table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+        .article-wrap th { background: #9a3412; color: #fff; padding: 10px 12px; text-align: left; font-weight: 600; }
+        .article-wrap td { padding: 10px 12px; border-bottom: 1px solid #eee; color: #444; vertical-align: top; }
+        .article-wrap tr:nth-child(even) { background: #fffbeb; }
+
+        .flow-box { background: #f8fafc; border-left: 4px solid #9a3412; padding: 16px 20px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+        .flow-box h4 { font-size: 15px; color: #9a3412; margin-bottom: 6px; }
+        .flow-box p { margin-bottom: 0; font-size: 14px; }
+
+        .tip-box { background: #dbeafe; border-left: 4px solid #1a56db; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .tip-box p { margin-bottom: 0; color: #1e40af; }
+        .warn-box { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .warn-box p { margin-bottom: 0; color: #92400e; }
+        .danger-box { background: #fee2e2; border-left: 4px solid #ef4444; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .danger-box p { margin-bottom: 0; color: #991b1b; }
+
+        .cta-box { background: linear-gradient(135deg, #1e3a8a, #1a56db); color: #fff; padding: 30px; border-radius: 10px; text-align: center; margin-top: 40px; }
+        .cta-box h3 { font-size: 20px; margin-bottom: 8px; }
+        .cta-box p { font-size: 14px; opacity: 0.9; margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 12px 32px; background: #f59e0b; color: #fff; border-radius: 6px; font-size: 15px; font-weight: 600; }
+
+        .footer { background: #1f2937; color: #9ca3af; padding: 30px 0; text-align: center; font-size: 12px; margin-top: 40px; }
+
+        .float-contact { position: fixed; right: 20px; bottom: 80px; z-index: 99; display: flex; flex-direction: column; gap: 10px; }
+        .float-btn { width: 56px; height: 56px; background: #1a56db; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 4px 16px rgba(26,86,219,0.4); cursor: pointer; transition: transform 0.2s; }
+        .float-btn:hover { transform: scale(1.1); }
+        .float-btn.wechat { background: #07c160; box-shadow: 0 4px 16px rgba(7,193,96,0.4); }
+        .float-btn.phone { background: #f59e0b; box-shadow: 0 4px 16px rgba(245,158,11,0.4); }
+
+        .wechat-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999; align-items: center; justify-content: center; }
+        .wechat-modal.show { display: flex; }
+        .wechat-modal-content { background: #fff; border-radius: 12px; padding: 32px 28px; width: 320px; text-align: center; position: relative; }
+        .wechat-modal-close { position: absolute; top: 12px; right: 16px; font-size: 24px; color: #999; cursor: pointer; }
+        .wechat-modal-title { font-size: 18px; font-weight: 600; color: #1a56db; margin-bottom: 20px; }
+        .wechat-id-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
+        .wechat-id-row span { font-size: 20px; font-weight: 700; color: #1f2937; }
+        .copy-btn { padding: 6px 16px; background: #07c160; color: #fff; border: none; border-radius: 6px; font-size: 13px; cursor: pointer; }
+        .wechat-modal-tip { font-size: 12px; color: #9ca3af; }
+
+        @media (max-width: 600px) {
+            .article-wrap { padding: 24px 18px; margin: 16px 0; }
+            .article-wrap h1 { font-size: 21px; }
+            .article-wrap table { font-size: 12px; }
+            .article-wrap th, .article-wrap td { padding: 8px 6px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">厂房出租<span>.com</span></a>
+        <a href="index.html" class="back-link">← 返回首页</a>
+    </div>
+</header>
+
+<div class="container">
+    <article class="article-wrap">
+        <span class="article-tag" style="background:#ffedd5;color:#9a3412;">地面承重</span>
+        <h1>厂房地面能承重多少？租厂房地坪荷载标准与叉车货架选型指南（2026最新）</h1>
+        <div class="article-meta">发布时间：2026-12-02 &nbsp;|&nbsp; 更新：2026-12-02 &nbsp;|&nbsp; 阅读：约7分钟</div>
+
+        <p>厂房地面承重是多少，直接决定你能上多重的设备、能不能开叉车、货架能堆多高。很多企业签完合同、设备进场才发现地面压不下去、二楼楼板一压就颤。本文讲清厂房地面与楼面的荷载标准数值、1kN/㎡ 换算成多少公斤、叉车和货架的核算方法、地坪类型怎么选，以及验厂时怎么查地面。</p>
+
+        <div class="danger-box">
+            <p><strong>先分清两个概念：</strong>一楼<strong>地面荷载</strong>由地基和垫层承担，数值大；二楼及以上是<strong>楼面荷载</strong>，由楼板承担，数值小得多。谈"厂房地面承重"时必须先问一句：你说的是一楼地面，还是楼上楼面？两者能差 10 倍以上。</p>
+        </div>
+
+        <h2>一、厂房地面承重的标准数值是多少</h2>
+        <p>厂房的荷载不是房东随口报的，设计时要按国家标准取值。《建筑结构荷载规范》GB 50009-2012 规定，工业建筑楼面上<strong>无设备区域的操作荷载</strong>（操作人员、一般工具、零星原料和成品）可按均布活荷载 <strong>2.0kN/㎡</strong> 考虑，设备区域则按设备实际情况单独计算（<a href="https://www.mohurd.gov.cn/cms_files/filemanager/mohurdold/file/old/2012/20120723/GB50009-2012%20%E5%BB%BA%E7%AD%91%E7%BB%93%E6%9E%84%E8%8D%B7%E8%BD%BD%E8%A7%84%E8%8C%83.pdf" rel="nofollow" target="_blank">GB 50009-2012 原文</a>）。</p>
+
+        <div class="tip-box">
+            <p><strong>换算口诀：1kN/㎡ ≈ 100kg/㎡。</strong>所以 2.0kN/㎡ 约等于每平方米 200 公斤；10kN/㎡ 约等于每平方米 1 吨；30kN/㎡ 约等于每平方米 3 吨。房东说"能承重 500 公斤"，你要问清是每平方米 500 公斤还是整个区域 500 公斤。</p>
+        </div>
+
+        <p>不同车间差别极大。GB 50009 附录 D 给出了一般金工车间的楼面等效均布活荷载：板跨 ≥1.2m 时，一类金工车间可达 22.0kN/㎡，四类金工车间为 12.0kN/㎡；次梁、主梁对应取值更低（<a href="https://gf.cabr-fire.com/article-13719.htm" rel="nofollow" target="_blank">附录 D 荷载表</a>）。也就是说，同样是"厂房楼面"，设计用途不同，承载力能差一到两倍。</p>
+
+        <p>地面（一楼）荷载另有规定。《机械工业厂房结构设计规范》GB 50906-2013 明确，机械加工、装配、焊接、工具修理等各类车间的地面荷载，工艺无特殊要求时可取 <strong>10.0～30.0kN/㎡</strong>；中央工具库、工具分发室可取 8.0～15.0kN/㎡（<a href="http://www.jianbiaoku.com/webarbs/book/53233/1227691.shtml" rel="nofollow" target="_blank">GB 50906 条文</a>）。</p>
+
+        <h3>常见厂房类型荷载参考</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>厂房类型</th>
+                    <th>一楼地面参考</th>
+                    <th>二楼楼面参考</th>
+                    <th>适合放什么</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>轻工/电子装配</td>
+                    <td>约 5～10kN/㎡</td>
+                    <td>约 2～4kN/㎡</td>
+                    <td>轻型流水线、手工装配、包装</td>
+                </tr>
+                <tr>
+                    <td>一般机械加工</td>
+                    <td>约 10～20kN/㎡</td>
+                    <td>约 8～12kN/㎡</td>
+                    <td>中小型机床、注塑机、冲床</td>
+                </tr>
+                <tr>
+                    <td>重型机械/铸造</td>
+                    <td>约 20～30kN/㎡</td>
+                    <td>一般不宜上楼</td>
+                    <td>大型设备、行车作业区</td>
+                </tr>
+                <tr>
+                    <td>仓储物流（货架）</td>
+                    <td>约 10～20kN/㎡</td>
+                    <td>需专项核算</td>
+                    <td>横梁式货架、堆垛、分拣线</td>
+                </tr>
+                <tr>
+                    <td>普通办公/研发</td>
+                    <td>约 2～3kN/㎡</td>
+                    <td>约 2kN/㎡</td>
+                    <td>办公、实验室轻设备</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>上表为常见取值范围，<strong>不能替代设计图纸</strong>。真正可靠的依据只有两条：结构施工图的荷载设计值，或专项承载力鉴定报告的结论（参见站内<a href="article-70.html">厂房安全鉴定报告怎么看</a>）。</p>
+
+        <h2>二、叉车能不能上楼？先算清三个数</h2>
+        <p>"叉车能不能上二楼"是租高层厂房最常踩的坑。判断不能靠感觉，要算三个数：</p>
+
+        <h3>1. 叉车总重 = 自重 + 载重</h3>
+        <p>一台常见电动平衡重叉车自重 1.5～3 吨，额定载重 1～3 吨，满载时总重可达 4～6 吨，分摊到四个轮子上，<strong>单轮轮压往往超过 1 吨</strong>。这是<strong>集中荷载</strong>，与楼面按均布荷载设计的逻辑完全不同。</p>
+
+        <h3>2. 楼面活荷载设计值</h3>
+        <p>如果二楼楼面按 2.0～4.0kN/㎡（即 200～400kg/㎡）设计，一台满载 5 吨的叉车集中在几平方米的作业区域，等效均布荷载很容易翻倍超标。这就是为什么很多"工业上楼"项目明确禁止燃油叉车和重型叉车上楼，改用电动托盘车、地牛或垂直提升机。</p>
+
+        <h3>3. 楼板与梁的实际状态</h3>
+        <p>即使是按重载设计的楼面，若已使用多年、出现裂缝或锈蚀，实际承载力会打折。涉及叉车、货架、重型设备上楼，建议做专项承载力核算，不要只凭设计说明。同时留意楼层净高是否够设备与叉车作业（层高要求见站内<a href="article-14.html">厂房结构层高指南</a>）。</p>
+
+        <div class="warn-box">
+            <p><strong>实操结论：</strong>二楼及以上楼面，除明确标注重载设计（≥8kN/㎡ 且有专项核算）外，一般只适合电动托盘车、手动地牛和轻型搬运设备。<strong>燃油叉车、3 吨以上电动叉车基本不适合上楼</strong>。签约前把"允许使用的搬运设备类型"写进合同，能省掉后面扯不清的纠纷。</p>
+        </div>
+
+        <h2>三、货架和堆料怎么算荷载</h2>
+        <p>仓储类厂房最容易出问题的地方，是把"货架"当成均布荷载。实际受力方式是：</p>
+        <ul>
+            <li><strong>货架是集中荷载：</strong>横梁式货架的重量通过立柱传到地面或楼板的几个支承点上，单立柱点荷载可能达到数吨，必须按集中荷载校核，不能简单除以面积。</li>
+            <li><strong>堆料按均布考虑：</strong>托盘堆垛、散料堆放可近似按均布荷载计算，但要按<strong>最大堆高</strong>取值，而不是平均库存。</li>
+            <li><strong>货架高度影响更大：</strong>货架越高，立柱底部弯矩越大，对地面平整度和基础要求越高。一般货架区建议做金刚砂耐磨地坪并保证基层强度。</li>
+            <li><strong>要留安全余量：</strong>按设计荷载的 70%～80% 使用是行业常见做法，给设备检修、临时堆放留出空间。</li>
+        </ul>
+
+        <h2>四、地坪类型怎么选：金刚砂、环氧还是固化剂</h2>
+        <p>厂房地面承重不仅看结构，也看面层。面层选错，轻则起砂起灰影响产品洁净度，重则被叉车压出坑、脱层。</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>类型</th>
+                    <th>核心性能</th>
+                    <th>适用场景</th>
+                    <th>注意点</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>金刚砂耐磨地坪</strong></td>
+                    <td>与混凝土基层一体，耐磨抗压最强，可承受重型叉车频繁碾压</td>
+                    <td>叉车通道、货架区、机械加工车间、装卸区</td>
+                    <td>需与混凝土浇筑同步施工，养护期一般 7 天以上</td>
+                </tr>
+                <tr>
+                    <td><strong>环氧地坪</strong></td>
+                    <td>整体无缝、防尘、可做防静电与防腐，装饰性好</td>
+                    <td>电子、医药、食品等洁净车间，轻载区域</td>
+                    <td>抗压耐磨弱于金刚砂，重载下易压痕脱层；基层含水率需达标</td>
+                </tr>
+                <tr>
+                    <td><strong>混凝土密封固化剂</strong></td>
+                    <td>渗透硬化，提升起砂地面的硬度和耐磨性</td>
+                    <td>老旧水泥地面翻新、仓库</td>
+                    <td>不改变平整度和外观，只能治理起砂，不能修复结构问题</td>
+                </tr>
+                <tr>
+                    <td><strong>环氧砂浆地坪</strong></td>
+                    <td>在环氧中加入石英砂提高抗压，厚度 2～5mm</td>
+                    <td>兼顾洁净与中等荷载的混合区域</td>
+                    <td>成本高于普通环氧，重载区仍需谨慎</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>选型的基本逻辑是：<strong>重载、叉车高频通行优先金刚砂；洁净、防静电、防腐优先环氧；既有洁净又有局部重载，做分区处理</strong>——叉车通道做金刚砂，生产区做环氧砂浆。租厂房时若地面是普通水泥且已起砂，可要求房东做固化处理，或在租金中体现改造投入（改造归属与费用分担参见站内<a href="article-72.html">厂房装修费用与抵租金</a>）。</p>
+
+        <h2>五、厂房地面承重怎么查：验厂5步实操</h2>
+
+        <div class="flow-box">
+            <h4>第 1 步：要结构图纸，看荷载设计值</h4>
+            <p>直接问房东或园区要结构施工图的"设计总说明"，上面通常标注楼面活荷载设计值（如 4.0kN/㎡）。没有图纸，就要鉴定报告。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第 2 步：看有没有裂缝、沉降、起砂</h4>
+            <p>重点看柱脚、地坪接缝、叉车通道有无贯穿裂缝；用脚蹭一下地面，明显起灰说明面层已劣化。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第 3 步：确认地坪类型与厚度</h4>
+            <p>金刚砂地坪表面有骨料颗粒感、颜色偏灰；环氧地坪表面光滑有光泽。厚度和做法决定能扛多重，必要时可做小面积取芯或硬度检测。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第 4 步：核对设备与荷载是否匹配</h4>
+            <p>把你的设备重量、占地面积、叉车类型、货架方案列成清单，逐项对照设计荷载，超出就要求加固或换楼层。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第 5 步：小范围试运行再签长约</h4>
+            <p>条件允许时先短租或试生产，实际开一次叉车、放一组货架，观察楼板有无异常振动，比任何口头承诺都可靠。</p>
+        </div>
+
+        <h2>六、常见问题</h2>
+
+        <h3>1. 厂房地面承重一般是多少？</h3>
+        <p>一楼地面按 GB 50906 常见取 10～30kN/㎡（约每平方米 1～3 吨），轻工车间可低至 5kN/㎡ 左右；二楼楼面无设备区域按 GB 50009 基础值是 2.0kN/㎡，重载车间设计可到 8～12kN/㎡。具体以图纸或鉴定报告为准。</p>
+
+        <h3>2. 叉车能直接开上二楼吗？</h3>
+        <p>多数不能。叉车是集中荷载，满载总重常有 4～6 吨。二楼一般只允许电动托盘车、地牛等轻型设备，除非楼面明确按重载设计并做过专项核算。</p>
+
+        <h3>3. 地面起砂起灰，能要求房东处理吗？</h3>
+        <p>可以协商。起砂属于地面面层劣化，若影响正常生产，可要求房东在交付前做密封固化处理，或在合同中约定由租户改造、费用抵扣租金。注意区分面层问题与结构问题——后者要按<a href="article-70.html">安全鉴定</a>的结论处理。</p>
+
+        <h3>4. 地坪能自己改造吗？费用谁承担？</h3>
+        <p>改造须经房东书面同意，涉及结构层时还要走审批。费用分担、改造物归属与退租时是否补偿，都应写进合同，避免退租时被要求"恢复原状"。</p>
+
+        <h2>七、租厂房查地面承重的避坑清单</h2>
+        <ol>
+            <li><strong>不问一楼二楼：</strong>先确认谈的是地面还是楼面</li>
+            <li><strong>不信口头数字：</strong>"能承重几吨"必须落到图纸或报告</li>
+            <li><strong>混淆单位：</strong>kN/㎡、kg/㎡、吨/㎡ 要换算清楚</li>
+            <li><strong>忽略集中荷载：</strong>叉车、货架不能按均布算</li>
+            <li><strong>忽略设备动载：</strong>冲床、注塑机有冲击和振动</li>
+            <li><strong>只看面层不看基层：</strong>地坪再漂亮，基层强度不足照样开裂</li>
+            <li><strong>用平均库存算堆载：</strong>要按最大堆高取值</li>
+            <li><strong>不写进合同：</strong>允许的设备类型、荷载上限要写明</li>
+            <li><strong>省掉试运行：</strong>能短租先试，别一次签五年</li>
+            <li><strong>忽略地坪养护期：</strong>新做地坪 7 天内不能上重车</li>
+        </ol>
+
+        <div class="tip-box">
+            <p><strong>总结：</strong>厂房地面承重的判断顺序是——先分一楼地面还是楼上楼面，再看结构图纸的荷载设计值，然后把设备、叉车、货架的实际受力换算成集中荷载去核对，最后用地坪类型兜住耐磨和洁净需求。三个数字记牢：楼面无设备区 2.0kN/㎡、机械厂房地面 10～30kN/㎡、1kN/㎡≈100kg/㎡。</p>
+        </div>
+
+        <div class="cta-box">
+            <h3>需要能上重设备、地面过硬的厂房？</h3>
+            <p>免费提交厂房求租需求，说明设备重量与叉车类型，专业团队按承载条件筛选上海各区厂房，不向承租方收费</p>
+            <a href="index.html#contact" class="cta-btn">免费提交厂房需求</a>
+        </div>
+    </article>
+</div>
+
+<footer class="footer">
+    <p>© 2026 厂房出租.com 版权所有 | 本站仅提供信息对接服务，不参与租赁交易</p>
+</footer>
+
+<div class="float-contact">
+    <div class="float-btn wechat" id="floatWechat" title="微信咨询">💬</div>
+    <div class="float-btn phone" id="floatPhone" title="电话咨询">📞</div>
+    <div class="float-btn" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆️</div>
+</div>
+
+<div class="wechat-modal" id="wechatModal">
+    <div class="wechat-modal-content">
+        <span class="wechat-modal-close" onclick="closeWechatModal()">&times;</span>
+        <div class="wechat-modal-title">微信咨询</div>
+        <div class="wechat-id-row">
+            <span id="wechatIdText">mfujun</span>
+            <button class="copy-btn" onclick="copyWechatId()">复制</button>
+        </div>
+        <div class="wechat-modal-tip">长按或点击复制微信号，打开微信添加好友</div>
+    </div>
+</div>
+
+<script>
+    var WECHAT_ID = 'mfujun';
+    var PHONE_NUM = '13764427878';
+    document.getElementById('floatWechat').addEventListener('click', function() {
+        document.getElementById('wechatIdText').textContent = WECHAT_ID;
+        document.getElementById('wechatModal').classList.add('show');
+    });
+    function closeWechatModal() { document.getElementById('wechatModal').classList.remove('show'); }
+    document.getElementById('wechatModal').addEventListener('click', function(e) {
+        if (e.target === this) closeWechatModal();
+    });
+    function copyWechatId() { copyText(WECHAT_ID, '微信号已复制，打开微信粘贴添加'); }
+    document.getElementById('floatPhone').addEventListener('click', function() {
+        var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+        if (isMobile) { window.location.href = 'tel:' + PHONE_NUM; }
+        else { copyText(PHONE_NUM, '电话号码已复制：' + PHONE_NUM); }
+    });
+    function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function() { alert(successMsg); }).catch(function() { fallbackCopy(text, successMsg); });
+        } else { fallbackCopy(text, successMsg); }
+    }
+    function fallbackCopy(text, successMsg) {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); alert(successMsg); } catch (e) { alert('复制失败，请手动复制：' + text); }
+        document.body.removeChild(ta);
+    }
+</script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7edd37a60685717c6dfac22d46cde354";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
