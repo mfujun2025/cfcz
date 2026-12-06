@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>厂房冬季要注意什么？防火防冻防积雪指南（2026最新）</title>
+    <meta name="description" content="厂房冬季怎么防？屋顶积雪与雪荷载算法、清雪正确顺序、水管喷淋防冻四招、取暖用电防火、看房清单与租赁责任划分，附规范依据与10条避坑。">
+    <meta name="keywords" content="厂房冬季,厂房冬季防火,厂房屋顶积雪,厂房雪荷载,厂房水管防冻,厂房冬季安全,大跨度厂房积雪,厂房取暖用电">
+    <link rel="canonical" href="https://厂房出租.com/article-91.html">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            color: #333; line-height: 1.8; background: #f5f7fa;
+        }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+        .header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 100; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+        .logo { font-size: 22px; font-weight: 700; color: #1a56db; }
+        .logo span { color: #f59e0b; }
+        .back-link { font-size: 14px; color: #1a56db; }
+
+        .article-wrap { background: #fff; margin: 30px 0; padding: 40px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+        .article-tag { display: inline-block; padding: 3px 10px; background: #eff6ff; color: #1d4ed8; font-size: 12px; border-radius: 4px; margin-bottom: 14px; }
+        .article-wrap h1 { font-size: 26px; color: #1f2937; line-height: 1.4; margin-bottom: 14px; }
+        .article-meta { font-size: 13px; color: #9ca3af; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+        .article-wrap h2 { font-size: 20px; color: #1a56db; margin: 30px 0 12px; padding-left: 10px; border-left: 4px solid #1a56db; }
+        .article-wrap h3 { font-size: 17px; color: #1f2937; margin: 22px 0 10px; }
+        .article-wrap p { margin-bottom: 14px; color: #444; }
+        .article-wrap ul, .article-wrap ol { margin: 10px 0 16px 24px; }
+        .article-wrap li { margin-bottom: 8px; color: #444; }
+        .article-wrap strong { color: #1f2937; }
+        .article-wrap a[href^="article"] { color: #1a56db; border-bottom: 1px dashed #93c5fd; }
+
+        .jd-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+        .jd-table th { background: #1d4ed8; color: #fff; padding: 10px 12px; text-align: left; font-weight: 600; }
+        .jd-table td { padding: 10px 12px; border-bottom: 1px solid #eee; color: #444; vertical-align: top; }
+        .jd-table tr:nth-child(even) { background: #eff6ff; }
+        .jd-table tr:hover { background: #dbeafe; }
+
+        .flow-box { background: #f8fafc; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+        .flow-box h4 { font-size: 15px; color: #1d4ed8; margin-bottom: 6px; }
+        .flow-box p { margin-bottom: 0; font-size: 14px; }
+
+        .tip-box { background: #dbeafe; border-left: 4px solid #1a56db; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .tip-box p { margin-bottom: 0; color: #1e40af; }
+        .warn-box { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .warn-box p { margin-bottom: 0; color: #92400e; }
+        .danger-box { background: #fee2e2; border-left: 4px solid #ef4444; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .danger-box p { margin-bottom: 0; color: #991b1b; }
+
+        .cta-box { background: linear-gradient(135deg, #1e3a8a, #1a56db); color: #fff; padding: 30px; border-radius: 10px; text-align: center; margin-top: 40px; }
+        .cta-box h3 { font-size: 20px; margin-bottom: 8px; }
+        .cta-box p { font-size: 14px; opacity: 0.9; margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 12px 32px; background: #f59e0b; color: #fff; border-radius: 6px; font-size: 15px; font-weight: 600; }
+
+        .footer { background: #1f2937; color: #9ca3af; padding: 30px 0; text-align: center; font-size: 12px; margin-top: 40px; }
+
+        .float-contact { position: fixed; right: 20px; bottom: 80px; z-index: 99; display: flex; flex-direction: column; gap: 10px; }
+        .float-btn { width: 56px; height: 56px; background: #1a56db; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 4px 16px rgba(26,86,219,0.4); cursor: pointer; transition: transform 0.2s; }
+        .float-btn:hover { transform: scale(1.1); }
+        .float-btn.wechat { background: #07c160; box-shadow: 0 4px 16px rgba(7,193,96,0.4); }
+        .float-btn.phone { background: #f59e0b; box-shadow: 0 4px 16px rgba(245,158,11,0.4); }
+
+        .wechat-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999; align-items: center; justify-content: center; }
+        .wechat-modal.show { display: flex; }
+        .wechat-modal-content { background: #fff; border-radius: 12px; padding: 32px 28px; width: 320px; text-align: center; position: relative; }
+        .wechat-modal-close { position: absolute; top: 12px; right: 16px; font-size: 24px; color: #999; cursor: pointer; }
+        .wechat-modal-title { font-size: 18px; font-weight: 600; color: #1a56db; margin-bottom: 20px; }
+        .wechat-id-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
+        .wechat-id-row span { font-size: 20px; font-weight: 700; color: #1f2937; }
+        .copy-btn { padding: 6px 16px; background: #07c160; color: #fff; border: none; border-radius: 6px; font-size: 13px; cursor: pointer; }
+        .wechat-modal-tip { font-size: 12px; color: #9ca3af; }
+
+        @media (max-width: 600px) {
+            .article-wrap { padding: 24px 18px; margin: 16px 0; }
+            .article-wrap h1 { font-size: 21px; }
+            .jd-table { font-size: 12px; }
+            .jd-table th, .jd-table td { padding: 8px 6px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">厂房出租<span>.com</span></a>
+        <a href="index.html" class="back-link">← 返回首页</a>
+    </div>
+</header>
+
+<div class="container">
+    <article class="article-wrap">
+        <span class="article-tag">冬季安全</span>
+        <h1>厂房冬季要注意什么？租厂房必查的防火、防冻、防屋顶积雪指南（2026最新）</h1>
+        <div class="article-meta">发布时间：2026-12-07 &nbsp;|&nbsp; 更新：2026-12-07 &nbsp;|&nbsp; 阅读：约8分钟</div>
+
+        <p>厂房冬季是全年风险最集中的时段：一场湿雪可能压弯大跨度钢屋面，一夜低温可能冻裂消防喷淋管，一台电暖器可能烧掉整个仓库。2026 年 12 月 6 日北方多地出现暴雪，气象与消防部门已提示关注大跨度建筑积雪垮塌风险。本文按<strong>屋顶积雪、管道防冻、取暖防火</strong>三条主线，讲清厂房冬季怎么查、怎么防、责任怎么分。</p>
+
+        <div class="danger-box">
+            <p><strong>先算一笔账：</strong>按 30 厘米湿雪、密度约 0.35 吨/立方米估算，屋面雪压约 1.0 kN/㎡，相当于<strong>每平方米压 100 公斤</strong>。一块 1000 平方米的厂房屋面，就是 100 吨的额外荷载——这已经远超多数轻钢厂房的屋面设计余量。</p>
+        </div>
+
+        <h2>一、为什么厂房冬季风险比住宅高</h2>
+        <p>同样一场雪，住宅小区很少出事，厂房却常出问题，原因在结构形式和使用方式：</p>
+        <ul>
+            <li><strong>跨度大、自重余量小：</strong>门式刚架、大跨度钢结构屋面自重轻，抵抗额外荷载的富余空间本就有限</li>
+            <li><strong>屋面薄弱：</strong>彩钢瓦、单层压型板抗局部集中荷载能力差，人踩都可能塌</li>
+            <li><strong>积雪分布不均：</strong>天沟、女儿墙、高低跨、屋面设备凸起处容易形成漂移堆积，局部雪压远高于平均值</li>
+            <li><strong>管线大量外露：</strong>给水、消防喷淋、冷却水、蒸汽冷凝水管多在室外或非采暖区</li>
+            <li><strong>冬季用电与动火增加：</strong>取暖设备、临时接线、检修焊接集中出现</li>
+        </ul>
+
+        <h2>二、第一防：厂房冬季屋顶积雪与雪荷载</h2>
+
+        <h3>1. 厂房屋顶到底能承多少雪</h3>
+        <p>按《建筑结构荷载规范》GB 50009，屋面雪荷载标准值等于<strong>屋面积雪分布系数乘以基本雪压</strong>，基本雪压取 50 年重现期统计值，对雪荷载敏感的结构取 100 年（<a href="https://gf.cabr-fire.com/m/article-13386.htm" rel="nofollow" target="_blank">规范条文</a>）。以上海为例，50 年重现期基本雪压约 0.20 kN/㎡（以现行规范表 E.5 为准）。</p>
+        <p>要注意：基本雪压是<strong>空旷平地的地面参考值</strong>，屋面还要乘分布系数；设计值针对的是规范假定的均匀积雪，实际暴雪、湿雪与局部堆积都可能突破余量。所以厂房冬季要防的不是"雪大不大"，而是<strong>积雪有没有及时清、有没有堆在不该堆的地方</strong>。</p>
+
+        <h3>2. 哪些厂房最危险</h3>
+        <ul>
+            <li>大跨度门式刚架、轻钢结构厂房，尤其是建成年代较早的</li>
+            <li>彩钢瓦、铁皮棚、简易搭盖的仓库和雨棚</li>
+            <li>有内天沟、女儿墙、高低跨、屋面设备基座的厂房——这些部位最容易局部堆雪</li>
+            <li>屋面已有锈蚀、渗漏、板面下挠、檩条变形的厂房</li>
+            <li>屋面上方有广告牌、风机、管道等凸出物的厂房</li>
+        </ul>
+        <p>如果厂房本身结构状况不明，建议入冬前做一次结构检查，必要时按<a href="article-70.html">厂房安全鉴定指南</a>委托专业机构复核承载力。</p>
+
+        <h3>3. 清雪的正确顺序</h3>
+        <p>住建部在低温雨雪冰冻期间房屋使用安全提示中给出了明确的清雪原则：<strong>从檐口向屋脊、从两边山墙向建筑中间、在屋脊线两侧同时进行、按顺序分块清除</strong>；清理时避免使用尖锐工具损坏结构，发现钢、木屋盖有明显变形、吊顶掉落或异响时立即撤离（<a href="https://www.mohurd.gov.cn/xinwen/gzdt/art/2025/art_0e82700a01304f86994dc62e331b9dc9.html" rel="nofollow" target="_blank">原文</a>）。</p>
+        <p>这个顺序的核心逻辑是<strong>对称卸载</strong>：先清一侧会造成偏载，可能把本来还能撑住的屋面推向失稳。此外还要注意：</p>
+        <ul>
+            <li>边下边清，不要等雪停——湿雪自重最大，压实或结冰后更难清除</li>
+            <li>不要单人上屋面，彩钢瓦承重弱、雪后湿滑，必须系安全带、两人以上作业</li>
+            <li>不要用铁锹、镐头等尖锐工具砸冰，容易破坏防水层和板面</li>
+            <li>屋檐、女儿墙端部的冰柱要及时清理，人员车辆不要在其下方停留</li>
+            <li>融雪期同样要巡查：积雪融化后渗漏、支座锈蚀、基础冻胀多在此时暴露</li>
+        </ul>
+
+        <div class="warn-box">
+            <p><strong>属地提示可参考：</strong>多地应急管理部门已明确，大跨度钢结构厂房、仓库等建筑屋面承重能力有限，积雪积冰持续堆积极易引发坍塌；发现屋面弯曲、异响、渗水等异常应立即撤离人员、禁止进入，并向属地部门报告（如<a href="http://www.jlbc.gov.cn/ztzl_3381/bcsyjglj/gzdt/202611/t20261109_1045824.html" rel="nofollow" target="_blank">白城市雪季安全风险提示</a>）。</p>
+        </div>
+
+        <h2>三、第二防：厂房冬季管道与设备防冻</h2>
+
+        <h3>1. 最容易冻裂的部位</h3>
+        <ul>
+            <li>室外及非采暖区的外露给水管、水表</li>
+            <li><strong>消防喷淋管、消火栓管、消防水箱</strong>——最容易被忽视，也最不能停</li>
+            <li>冷却塔、循环水管、冷却水泵</li>
+            <li>空压机储气罐排水口、蒸汽冷凝水管</li>
+            <li>车间地漏、水封弯——冻住后返味、返水</li>
+            <li>停产厂房的全套水路</li>
+        </ul>
+
+        <h3>2. 防冻四招</h3>
+        <div class="flow-box">
+            <h4>第一招：保温</h4>
+            <p>外露管加橡塑保温管壳，关键管段加电伴热带，水箱加保温罩。保温层破损要及时修补，包了不包全等于没包。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第二招：放空</h4>
+            <p>停产、长期空置的厂房，把非消防管路内的水放尽，关闭进水阀并挂牌。消防管路不得擅自放空或关闭，确需处理的必须先报备并落实替代措施。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第三招：微流</h4>
+            <p>不能停水的管路，低温夜间保持细小水流，用水流动防止结冰，同时保证排水通畅，避免地面积水结冰。</p>
+        </div>
+        <div class="flow-box">
+            <h4>第四招：巡查</h4>
+            <p>气温降到 0℃ 以下的夜间安排巡查，重点看外露管、消防水箱间温度、门窗是否关闭，做好温度与巡查记录，这也是事故后划分责任的依据。</p>
+        </div>
+
+        <h3>3. 冻裂了谁负责</h3>
+        <p>按民法典，出租人承担租赁物维修义务（第 712 条），承租人对租赁物负妥善保管义务，因保管不善造成毁损的应赔偿（第 714 条）。落到厂房冬季：房屋老化、保温缺失导致的冻裂一般由出租人维修；承租人未关门窗、停产未放空、私自改管导致的冻裂由承租人担责。详见<a href="article-52.html">厂房维修责任指南</a>。</p>
+
+        <div class="danger-box">
+            <p><strong>一条红线：</strong>不得以"防冻"为由擅自关闭、放空消防喷淋系统。消防设施停用属于消防违法行为，一旦期间发生火灾，责任极重。确需处理必须报消防或园区管理方，并落实临时替代措施。</p>
+        </div>
+
+        <h2>四、第三防：厂房冬季取暖与用电防火</h2>
+
+        <h3>1. 冬季火灾高发在哪</h3>
+        <ul>
+            <li><strong>电取暖设备：</strong>小太阳、电暖器、电炉长时间近距离烘烤货物、纸箱、木托盘</li>
+            <li><strong>私拉乱接、超负荷：</strong>插排串接、临时线径不足、开关发热</li>
+            <li><strong>货物堆放堵通道：</strong>为囤货把消防通道、消火栓、配电柜前堆满</li>
+            <li><strong>违规动火：</strong>冬季检修焊接、切割未办动火审批、未清周边可燃物</li>
+            <li><strong>彩钢夹芯板：</strong>泡沫芯材遇火蔓延极快，是厂房火灾扩大的主因之一</li>
+        </ul>
+
+        <h3>2. 合规要点</h3>
+        <ul>
+            <li>严禁在厂房、仓库内住人，"三合一"场所是消防重点整治对象（参考<a href="article-82.html">厂房能不能住人</a>）</li>
+            <li>严禁明火取暖、严禁在车间内生火盆、炭炉</li>
+            <li>动火作业必须审批、清理可燃物、配备灭火器材、专人监护</li>
+            <li>消防车道保持畅通，净宽净高一般不小于 4 米，不得堆货、停车</li>
+            <li>灭火器在有效期内、压力正常，消火栓箱不被遮挡，喷淋系统保持供水</li>
+            <li>下班断电、拉闸，取暖设备单独回路、人走电断</li>
+        </ul>
+
+        <h2>五、租厂房时冬季要重点看什么</h2>
+        <p>厂房冬季看房有独特优势：漏水、渗水、结露、保温差、排水不畅这些问题在冬天最容易暴露。带一份清单逐项核对：</p>
+
+        <table class="jd-table">
+            <thead>
+                <tr>
+                    <th>检查项</th>
+                    <th>怎么查</th>
+                    <th>风险信号</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>屋面形式与年限</strong></td>
+                    <td>问建成年份，看屋面板有无锈蚀、渗水痕、下挠</td>
+                    <td>彩钢瓦锈穿、板面明显下垂、多处补漏</td>
+                </tr>
+                <tr>
+                    <td><strong>天沟与落水管</strong></td>
+                    <td>看是否堵塞、有无积水线和冻裂痕</td>
+                    <td>天沟积满落叶、落水管断开</td>
+                </tr>
+                <tr>
+                    <td><strong>夹芯板芯材</strong></td>
+                    <td>查板材说明或破损处观察芯材</td>
+                    <td>泡沫芯材，防火等级低</td>
+                </tr>
+                <tr>
+                    <td><strong>消防设施</strong></td>
+                    <td>看喷淋、消火栓、灭火器、消防水箱水位</td>
+                    <td>喷淋管锈死、水箱无水、消火栓被埋</td>
+                </tr>
+                <tr>
+                    <td><strong>外露管道保温</strong></td>
+                    <td>沿外墙、屋面走一圈</td>
+                    <td>光管无保温、保温层破损脱落</td>
+                </tr>
+                <tr>
+                    <td><strong>供电容量</strong></td>
+                    <td>看配电柜铭牌、线径、有无私接线</td>
+                    <td>容量偏小、线路杂乱、插排串接</td>
+                </tr>
+                <tr>
+                    <td><strong>排水与地坪</strong></td>
+                    <td>看地漏、雨水沟、地面有无积水结冰</td>
+                    <td>排水不畅、地坪冻胀开裂</td>
+                </tr>
+                <tr>
+                    <td><strong>门窗密闭</strong></td>
+                    <td>试卷帘门、看密封条与门底缝隙</td>
+                    <td>缝隙大、冷风直灌，采暖成本高</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>六、冬季出问题，责任怎么分</h2>
+
+        <table class="jd-table">
+            <thead>
+                <tr>
+                    <th>情形</th>
+                    <th>一般责任主体</th>
+                    <th>说明</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>屋面因积雪超载损坏</td>
+                    <td>产权人为主</td>
+                    <td>结构安全属出租人义务；但合同约定由承租人清雪而未清，承租人需分担</td>
+                </tr>
+                <tr>
+                    <td>承租人未关窗、停产未放空致管道冻裂</td>
+                    <td>承租人</td>
+                    <td>未尽妥善保管义务，民法典第 714 条</td>
+                </tr>
+                <tr>
+                    <td>房屋老化、无保温导致冻裂</td>
+                    <td>出租人</td>
+                    <td>维修义务，民法典第 712 条</td>
+                </tr>
+                <tr>
+                    <td>停产停业、货物受损</td>
+                    <td>按合同与保险</td>
+                    <td>建议投保财产险与营业中断险，明确免赔与赔付范围</td>
+                </tr>
+                <tr>
+                    <td>消防违规被处罚</td>
+                    <td>按职责划分</td>
+                    <td>产权人负设施保障，使用人负日常管理</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="tip-box">
+            <p><strong>签约时的三个动作：</strong>①合同写明屋面清雪责任、费用承担与极端天气停产安排；②要求出租人提供消防设施验收或维保记录；③把"房屋主体结构、屋面、消防系统由出租人负责维修"写进维修条款，避免冬季扯皮。</p>
+        </div>
+
+        <h2>七、常见问题</h2>
+
+        <h3>1. 上海冬天雪不大，还要清雪吗？</h3>
+        <p>要。江南的雪多为湿雪，含水量高、单位体积更重；即使雪量不大，天沟、女儿墙、高低跨处的局部堆积和融冻结冰，也足以造成渗漏、荷载集中和冰柱坠落。</p>
+
+        <h3>2. 屋顶积雪能自己上去清吗？</h3>
+        <p>不建议。彩钢瓦屋面承重弱、雪后湿滑，踩踏和坠落风险都很高。应委托有高处作业条件的专业队伍，作业人员系安全带、两人以上、配备防滑措施，并按"檐口向屋脊、分块对称"的顺序清理。</p>
+
+        <h3>3. 停产期间消防管道能放空吗？</h3>
+        <p>不能擅自放空或关闭。消防设施停用属违法行为，确需处理的应报消防部门或园区管理方，落实临时替代措施并记录；恢复供水、系统试压合格后方可恢复生产。</p>
+
+        <h3>4. 冬季租厂房有什么议价空间？</h3>
+        <p>年底到春节前是传统淡季，空置房源议价空间相对大一些，可用较长租期或年付换取免租期与装修期。但也要留意房源空置的真实原因——长期空置的厂房更可能存在屋面渗漏、消防设施缺失等问题，务必按上面的清单实地核查。</p>
+
+        <h2>八、厂房冬季安全避坑清单</h2>
+        <ol>
+            <li><strong>不要等雪停再清：</strong>边下边清，湿雪最重，结冰后更难处理</li>
+            <li><strong>不要单人上屋面：</strong>彩钢瓦易踩塌，必须系安全带、两人以上</li>
+            <li><strong>不要用尖锐工具砸冰：</strong>会破坏防水层和板面</li>
+            <li><strong>不要只清屋面中间：</strong>天沟、女儿墙、高低跨才是堆积重灾区</li>
+            <li><strong>不要擅自关停消防喷淋：</strong>防冻不能以停用消防设施为代价</li>
+            <li><strong>不要用明火或违规电炉取暖：</strong>一个取暖器就能引燃整仓货物</li>
+            <li><strong>不要在厂房仓库内住人：</strong>"三合一"是整治重点，风险最高</li>
+            <li><strong>不要忘记停产放空：</strong>放空要记录，进水阀挂牌，避免误开</li>
+            <li><strong>不要把清雪责任留白：</strong>合同写清谁清、费用谁出、停产怎么算</li>
+            <li><strong>不要忽略雪后复查：</strong>融雪渗漏、构件变形要及时检查，必要时重新做安全鉴定</li>
+        </ol>
+
+        <div class="tip-box">
+            <p><strong>总结：</strong>厂房冬季防御的核心是三件事——<strong>屋面及时对称清雪、管道保温放空不放消防、取暖用电守住红线</strong>。租厂房时把清雪责任、维修责任、消防维保写进合同，比出事后争论谁赔更省钱。</p>
+        </div>
+
+        <div class="cta-box">
+            <h3>需要结构可靠、消防齐全的厂房？</h3>
+            <p>免费提交厂房求租需求，专业团队按需匹配上海各区厂房房源，协助核验产权、结构与消防资料，不向承租方收费</p>
+            <a href="index.html#contact" class="cta-btn">免费提交厂房需求</a>
+        </div>
+    </article>
+</div>
+
+<footer class="footer">
+    <p>© 2026 厂房出租.com 版权所有 | 本站仅提供信息对接服务，不参与租赁交易</p>
+</footer>
+
+<div class="float-contact">
+    <div class="float-btn wechat" id="floatWechat" title="微信咨询">💬</div>
+    <div class="float-btn phone" id="floatPhone" title="电话咨询">📞</div>
+    <div class="float-btn" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆️</div>
+</div>
+
+<div class="wechat-modal" id="wechatModal">
+    <div class="wechat-modal-content">
+        <span class="wechat-modal-close" onclick="closeWechatModal()">&times;</span>
+        <div class="wechat-modal-title">微信咨询</div>
+        <div class="wechat-id-row">
+            <span id="wechatIdText">mfujun</span>
+            <button class="copy-btn" onclick="copyWechatId()">复制</button>
+        </div>
+        <div class="wechat-modal-tip">长按或点击复制微信号，打开微信添加好友</div>
+    </div>
+</div>
+
+<script>
+    var WECHAT_ID = 'mfujun';
+    var PHONE_NUM = '13764427878';
+    document.getElementById('floatWechat').addEventListener('click', function() {
+        document.getElementById('wechatIdText').textContent = WECHAT_ID;
+        document.getElementById('wechatModal').classList.add('show');
+    });
+    function closeWechatModal() { document.getElementById('wechatModal').classList.remove('show'); }
+    document.getElementById('wechatModal').addEventListener('click', function(e) {
+        if (e.target === this) closeWechatModal();
+    });
+    function copyWechatId() { copyText(WECHAT_ID, '微信号已复制，打开微信粘贴添加'); }
+    document.getElementById('floatPhone').addEventListener('click', function() {
+        var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+        if (isMobile) { window.location.href = 'tel:' + PHONE_NUM; }
+        else { copyText(PHONE_NUM, '电话号码已复制：' + PHONE_NUM); }
+    });
+    function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function() { alert(successMsg); }).catch(function() { fallbackCopy(text, successMsg); });
+        } else { fallbackCopy(text, successMsg); }
+    }
+    function fallbackCopy(text, successMsg) {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); alert(successMsg); } catch (e) { alert('复制失败，请手动复制：' + text); }
+        document.body.removeChild(ta);
+    }
+</script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7edd37a60685717c6dfac22d46cde354";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+</body>
+</html>
