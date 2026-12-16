@@ -4,4 +4,3 @@ Disallow: /admin/
 Disallow: /private/
 
 Sitemap: https://厂房出租.com/sitemap.xml
-# build-check 2026-12-17
