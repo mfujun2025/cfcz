@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>厂房电费怎么省？峰谷电价与基本电费降本指南（2026）</title>
+    <meta name="description" content="厂房电费怎么省？上海峰谷时段与浮动比例、容量与需量计费62.5%平衡点算法、功率因数0.85/0.90考核，附租房必查5项与10条避坑。">
+    <meta name="keywords" content="厂房电费,厂房电费怎么省,峰谷电价,基本电费,需量电费,功率因数,两部制电价,大工业用电,厂房用电成本">
+    <link rel="canonical" href="https://厂房出租.com/article-101.html">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            color: #333; line-height: 1.8; background: #f5f7fa;
+        }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+        .header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 100; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+        .logo { font-size: 22px; font-weight: 700; color: #1a56db; }
+        .logo span { color: #f59e0b; }
+        .back-link { font-size: 14px; color: #1a56db; }
+
+        .article-wrap { background: #fff; margin: 30px 0; padding: 40px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+        .article-tag { display: inline-block; padding: 3px 10px; background: #eff6ff; color: #1d4ed8; font-size: 12px; border-radius: 4px; margin-bottom: 14px; }
+        .article-wrap h1 { font-size: 26px; color: #1f2937; line-height: 1.4; margin-bottom: 14px; }
+        .article-meta { font-size: 13px; color: #9ca3af; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+        .article-wrap h2 { font-size: 20px; color: #1a56db; margin: 30px 0 12px; padding-left: 10px; border-left: 4px solid #1a56db; }
+        .article-wrap h3 { font-size: 17px; color: #1f2937; margin: 22px 0 10px; }
+        .article-wrap p { margin-bottom: 14px; color: #444; }
+        .article-wrap ul, .article-wrap ol { margin: 10px 0 16px 24px; }
+        .article-wrap li { margin-bottom: 8px; color: #444; }
+        .article-wrap strong { color: #1f2937; }
+        .article-wrap a[href^="article"] { color: #1a56db; border-bottom: 1px dashed #93c5fd; }
+
+        .jd-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+        .jd-table th { background: #1d4ed8; color: #fff; padding: 10px 12px; text-align: left; font-weight: 600; }
+        .jd-table td { padding: 10px 12px; border-bottom: 1px solid #eee; color: #444; vertical-align: top; }
+        .jd-table tr:nth-child(even) { background: #eff6ff; }
+        .jd-table tr:hover { background: #dbeafe; }
+
+        .tip-box { background: #dbeafe; border-left: 4px solid #1a56db; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .tip-box p { margin-bottom: 0; color: #1e40af; }
+        .warn-box { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .warn-box p { margin-bottom: 0; color: #92400e; }
+        .danger-box { background: #fee2e2; border-left: 4px solid #ef4444; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .danger-box p { margin-bottom: 0; color: #991b1b; }
+
+        .cta-box { background: linear-gradient(135deg, #1e3a8a, #1a56db); color: #fff; padding: 30px; border-radius: 10px; text-align: center; margin-top: 40px; }
+        .cta-box h3 { font-size: 20px; margin-bottom: 8px; }
+        .cta-box p { font-size: 14px; opacity: 0.9; margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 12px 32px; background: #f59e0b; color: #fff; border-radius: 6px; font-size: 15px; font-weight: 600; }
+
+        .footer { background: #1f2937; color: #9ca3af; padding: 30px 0; text-align: center; font-size: 12px; margin-top: 40px; }
+
+        .float-contact { position: fixed; right: 20px; bottom: 80px; z-index: 99; display: flex; flex-direction: column; gap: 10px; }
+        .float-btn { width: 56px; height: 56px; background: #1a56db; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 4px 16px rgba(26,86,219,0.4); cursor: pointer; transition: transform 0.2s; }
+        .float-btn:hover { transform: scale(1.1); }
+        .float-btn.wechat { background: #07c160; box-shadow: 0 4px 16px rgba(7,193,96,0.4); }
+        .float-btn.phone { background: #f59e0b; box-shadow: 0 4px 16px rgba(245,158,11,0.4); }
+
+        .wechat-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999; align-items: center; justify-content: center; }
+        .wechat-modal.show { display: flex; }
+        .wechat-modal-content { background: #fff; border-radius: 12px; padding: 32px 28px; width: 320px; text-align: center; position: relative; }
+        .wechat-modal-close { position: absolute; top: 12px; right: 16px; font-size: 24px; color: #999; cursor: pointer; }
+        .wechat-modal-title { font-size: 18px; font-weight: 600; color: #1a56db; margin-bottom: 20px; }
+        .wechat-id-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
+        .wechat-id-row span { font-size: 20px; font-weight: 700; color: #1f2937; }
+        .copy-btn { padding: 6px 16px; background: #07c160; color: #fff; border: none; border-radius: 6px; font-size: 13px; cursor: pointer; }
+        .wechat-modal-tip { font-size: 12px; color: #9ca3af; }
+
+        @media (max-width: 600px) {
+            .article-wrap { padding: 24px 18px; margin: 16px 0; }
+            .article-wrap h1 { font-size: 21px; }
+            .jd-table { font-size: 12px; }
+            .jd-table th, .jd-table td { padding: 8px 6px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">厂房出租<span>.com</span></a>
+        <a href="index.html" class="back-link">← 返回首页</a>
+    </div>
+</header>
+
+<div class="container">
+    <article class="article-wrap">
+        <span class="article-tag">用电成本</span>
+        <h1>厂房电费怎么省？峰谷电价、基本电费与功率因数降本指南（2026）</h1>
+        <div class="article-meta">发布时间：2026-12-17 &nbsp;|&nbsp; 更新：2026-12-17 &nbsp;|&nbsp; 阅读：约7分钟</div>
+
+        <p>厂房电费是投产后每月最大的一笔变动成本，但多数企业只盯着租金单价，忽略了电费里三个可调项：<strong>峰谷时段、基本电费的计费方式、功率因数考核</strong>。三项调整到位，电费账单往往能降下一截。本文按上海现行电价规则，把这三招和租房时要提前看懂的五件事讲清楚。</p>
+
+        <h2>一、先搞清你执行哪种电价</h2>
+        <p>算电费之前，先确认自己的用电类别，因为两类电价的省钱逻辑完全不同：</p>
+
+        <table class="jd-table">
+            <thead>
+                <tr>
+                    <th>对比项</th>
+                    <th>单一制</th>
+                    <th>两部制（大工业）</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>电费构成</td>
+                    <td>电量 × 电量电价</td>
+                    <td>电量 × 电量电价 + 容量或需量 × 基本电价</td>
+                </tr>
+                <tr>
+                    <td>分时划分</td>
+                    <td>高峰 6:00-22:00，低谷 22:00-次日6:00</td>
+                    <td>分高峰、平段、低谷，夏冬另有尖峰</td>
+                </tr>
+                <tr>
+                    <td>典型适用</td>
+                    <td>用电量小、变压器容量低的租户</td>
+                    <td>有独立变压器、负荷较大的生产企业</td>
+                </tr>
+                <tr>
+                    <td>省钱关键</td>
+                    <td>错峰用电</td>
+                    <td>错峰 + 基本电费计费方式 + 功率因数</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>绝大多数成规模的厂房属于两部制。此时电费账单里有相当一部分并不随产量变化，而是由变压器容量决定的<strong>固定基本电费</strong>，这正是最容易省下的部分。</p>
+
+        <h2>二、第一招：错峰生产，峰谷价差最高约 4.5 倍</h2>
+        <p>上海两部制用户的分时时段（依据<a href="https://www.shanghai.gov.cn/cmsres/d2/d2e1a9d0fc1143d3b2dc57527911ed11/f8881afab539609c738769b95f446090.pdf" rel="nofollow" target="_blank">沪发改价管〔2022〕50号</a>）：</p>
+
+        <table class="jd-table">
+            <thead>
+                <tr>
+                    <th>时段</th>
+                    <th>峰段</th>
+                    <th>平段</th>
+                    <th>低谷</th>
+                    <th>尖峰</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>夏季 7-9 月</td>
+                    <td>8:00-15:00、18:00-21:00</td>
+                    <td>6:00-8:00、15:00-18:00、21:00-22:00</td>
+                    <td>22:00-次日6:00</td>
+                    <td>7、8 月 12:00-14:00</td>
+                </tr>
+                <tr>
+                    <td>其他月份</td>
+                    <td>8:00-11:00、18:00-21:00</td>
+                    <td>6:00-8:00、11:00-18:00、21:00-22:00</td>
+                    <td>22:00-次日6:00</td>
+                    <td>1、12 月 19:00-21:00</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>浮动比例同样是关键：夏季（7-9 月）与冬季（1、12 月）<strong>高峰上浮 80%、低谷下浮 60%</strong>，尖峰在高峰电价基础上再上浮 25%；其他月份高峰上浮 60%、低谷下浮 50%。按平段为基准折算，<strong>夏冬季峰段电价约为谷段的 4.5 倍，其他月份约 3.2 倍</strong>。</p>
+
+        <ul>
+            <li><strong>可移峰的工序</strong>：熔炼、烘干、热处理、空压机、冷冻机组、充电设备</li>
+            <li><strong>可移谷的做法</strong>：两班倒调整为早班+夜班，把高耗能工序压到 22:00 之后</li>
+            <li><strong>可蓄能的做法</strong>：蓄冷空调、蓄热水箱、储能，把谷电存下来白天用</li>
+        </ul>
+
+        <h2>三、第二招：基本电费按容量还是按需量</h2>
+        <p>两部制的基本电费有两种计收方式，选错了每月白交钱：</p>
+
+        <table class="jd-table">
+            <thead>
+                <tr>
+                    <th>计收方式</th>
+                    <th>计算公式</th>
+                    <th>上海 10 千伏单价（2026 年 8 月表）</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>按变压器容量</td>
+                    <td>容量(kVA) × 容量单价</td>
+                    <td><strong>44.80 元/千伏安·月</strong></td>
+                </tr>
+                <tr>
+                    <td>按最大需量</td>
+                    <td>最大需量(kW) × 需量单价</td>
+                    <td><strong>28.00 元/千瓦·月</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>两种方式的<strong>平衡点是 62.5%</strong>：当最大需量与变压器容量的比值低于 62.5% 时，按需量计费更省；高于 62.5% 时，按容量计费更省。算式很简单——令 28 × 需量 = 44.80 × 容量，解得需量/容量 = 62.5%（单价取自<a href="https://95598.cn/omg-static/omg-static/99307281840127780527501488950508.pdf" rel="nofollow" target="_blank">国网上海代理购电电价表</a>，不同电压等级单价略有差异，以当期账单为准）。</p>
+
+        <div class="tip-box">
+            <p><strong>算一笔账：</strong>800 千伏安变压器，实测最大需量 380 千瓦，比值 47.5% ＜ 62.5%。按容量：44.80×800＝35,840 元/月；按需量：28×380＝10,640 元/月。<strong>仅换个计费方式，每月省 25,200 元</strong>，一年就是 30 万量级，这是厂房电费里最容易忽略的一块。反过来，若最大需量已接近或超过容量的 62.5%，就不要盲目改成需量计费。</p>
+        </div>
+
+        <p>按<a href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/201607/t20160706_963122_ext.html" rel="nofollow" target="_blank">发改办价格〔2016〕1583号</a>，合同最大需量核定值<strong>可按月变更</strong>，提前 5 个工作日向供电企业申请即可；但实际最大需量超过合同值 105% 的部分，基本电费要加倍收取。所以按需量计费要留出余量，不能把数字卡得太紧。</p>
+
+        <h2>四、第三招：功率因数考核与无功补偿</h2>
+        <p>功率因数不达标，会被加收力调电费，这部分厂房电费纯属白花。考核标准分两档：<strong>160 千伏安以上的高压供电工业用户，功率因数标准 0.90；100 千伏安及以上的其他工业用户，标准 0.85</strong>（依据<a href="https://95598.cn/omg-static/omg-static/99304091088064965010201770914331.pdf" rel="nofollow" target="_blank">功率因数调整电费办法</a>）。</p>
+        <ul>
+            <li><strong>低于标准</strong>：按比例加收电费，功率因数越低罚得越多</li>
+            <li><strong>高于标准</strong>：可获减收奖励，0.95 以上收益更明显</li>
+            <li><strong>改善手段</strong>：并联电容器补偿、自动投切补偿柜、避免电机长期空载、变频改造</li>
+        </ul>
+        <p>判断要不要装：翻三个月电费单，看"力调电费"这一栏是正是负。若每月被罚的金额明显高于补偿装置的一次性投入，装补偿柜就划算。</p>
+
+        <h2>五、租厂房时必须提前看懂的五件事</h2>
+        <ol>
+            <li><strong>是独立户号还是转供电</strong>：转供电容易被加价，核查方法见<a href="article-46.html">厂房水电费与转供电指南</a></li>
+            <li><strong>变压器容量与归属</strong>：容量越大基本电费越高，房东配"大马拉小车"的变压器，成本最终会摊到租金或电费里</li>
+            <li><strong>计量方式</strong>：是高供高计还是高供低计，能否分时计量，直接决定你能不能吃到峰谷价差</li>
+            <li><strong>有无无功补偿装置</strong>：补偿柜容量够不够、是否自动投切，决定力调电费是罚还是奖</li>
+            <li><strong>电价类别与基本电费计收方式</strong>：签约前问清是容量计费还是需量计费，必要时申请变更；确有扩容需求再看<a href="article-11.html">变压器增容指南</a></li>
+        </ol>
+
+        <p>把这些厂房电费用的账算进总成本再谈租金，才是真实的可比价格，具体测算方法可参考<a href="article-78.html">厂房租赁成本测算清单</a>。</p>
+
+        <h2>六、常见问题</h2>
+
+        <h3>1. 房东说电费"按表抄、1.2 元一度"，合理吗？</h3>
+        <p>偏高。上海两部制 10 千伏的到户电量电价通常明显低于 1 元/度，1.2 元/度往往包含了转供电加价。先确认是否有独立户号，再对照电网电价表核对。</p>
+
+        <h3>2. 户号在房东名下，我能改基本电费计费方式吗？</h3>
+        <p>不能直接改。计费方式是用电户与供电企业约定的，租户不是户号主体就没有申请资格。要么协商把户号过户到你名下，要么由房东代为申请变更，并写进合同。</p>
+
+        <h3>3. 订单波动大，最大需量每月都不一样怎么办？</h3>
+        <p>利用按月变更机制：提前 5 个工作日按下月生产计划申请调整合同最大需量；同时注意超过合同值 105% 的部分会加倍收取，宁可报高一点。</p>
+
+        <h3>4. 老板说装无功补偿"没必要"，怎么判断？</h3>
+        <p>看电费单的力调电费栏。连续几个月被罚，且罚款金额累计接近或超过补偿装置投入，就值得装；如果一直是奖励状态，说明现有补偿已经够用。</p>
+
+        <h2>七、厂房电费降本避坑清单</h2>
+        <ol>
+            <li><strong>不要拿单一制经验套两部制</strong>：两者省钱逻辑完全不同</li>
+            <li><strong>不要忽略基本电费</strong>：它不随产量变化，却可能占账单大头</li>
+            <li><strong>不要盲选按需量</strong>：需量接近容量 62.5% 时反而更贵</li>
+            <li><strong>不要把需量卡太紧</strong>：超合同值 105% 部分加倍收取</li>
+            <li><strong>不要忽略尖峰时段</strong>：1、12 月 19:00-21:00 电价最高</li>
+            <li><strong>不要只看总电费不看力调</strong>：罚款和奖励都在这一栏</li>
+            <li><strong>不要接受口头电价</strong>：电价类别、计费方式写进合同</li>
+            <li><strong>不要忽略户号归属</strong>：不是户号主体就没有变更权</li>
+            <li><strong>不要忽略容量虚高</strong>：变压器越大，固定成本越高</li>
+            <li><strong>不要只算租金不算电费</strong>：把电费并进总成本再比价</li>
+        </ol>
+
+        <div class="tip-box">
+            <p><strong>总结：</strong>厂房电费降本就三招——把高耗能工序挪到 22:00 后的谷段；按 62.5% 平衡点判断基本电费按容量还是按需量；盯住力调电费、该补就补无功。租房阶段提前确认户号、容量、计量和计费方式，比投产后才发现省得多。</p>
+        </div>
+
+        <div class="cta-box">
+            <h3>需要找独立户号、电量充足的厂房？</h3>
+            <p>提交用电需求，注明变压器容量与峰谷用电习惯，按条件匹配上海各区厂房房源，不向承租方收费</p>
+            <a href="index.html#contact" class="cta-btn">免费提交求租需求</a>
+        </div>
+    </article>
+</div>
+
+<footer class="footer">
+    <p>© 2026 厂房出租.com 版权所有 | 本站仅提供信息对接服务，不参与租赁交易</p>
+</footer>
+
+<div class="float-contact">
+    <div class="float-btn wechat" id="floatWechat" title="微信咨询">💬</div>
+    <div class="float-btn phone" id="floatPhone" title="电话咨询">📞</div>
+    <div class="float-btn" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆️</div>
+</div>
+
+<div class="wechat-modal" id="wechatModal">
+    <div class="wechat-modal-content">
+        <span class="wechat-modal-close" onclick="closeWechatModal()">&times;</span>
+        <div class="wechat-modal-title">微信咨询</div>
+        <div class="wechat-id-row">
+            <span id="wechatIdText">mfujun</span>
+            <button class="copy-btn" onclick="copyWechatId()">复制</button>
+        </div>
+        <div class="wechat-modal-tip">长按或点击复制微信号，打开微信添加好友</div>
+    </div>
+</div>
+
+<script>
+    var WECHAT_ID = 'mfujun';
+    var PHONE_NUM = '13764427878';
+    document.getElementById('floatWechat').addEventListener('click', function() {
+        document.getElementById('wechatIdText').textContent = WECHAT_ID;
+        document.getElementById('wechatModal').classList.add('show');
+    });
+    function closeWechatModal() { document.getElementById('wechatModal').classList.remove('show'); }
+    document.getElementById('wechatModal').addEventListener('click', function(e) {
+        if (e.target === this) closeWechatModal();
+    });
+    function copyWechatId() { copyText(WECHAT_ID, '微信号已复制，打开微信粘贴添加'); }
+    document.getElementById('floatPhone').addEventListener('click', function() {
+        var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+        if (isMobile) { window.location.href = 'tel:' + PHONE_NUM; }
+        else { copyText(PHONE_NUM, '电话号码已复制：' + PHONE_NUM); }
+    });
+    function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function() { alert(successMsg); }).catch(function() { fallbackCopy(text, successMsg); });
+        } else { fallbackCopy(text, successMsg); }
+    }
+    function fallbackCopy(text, successMsg) {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); alert(successMsg); } catch (e) { alert('复制失败，请手动复制：' + text); }
+        document.body.removeChild(ta);
+    }
+</script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7edd37a60685717c6dfac22d46cde354";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+</body>
+</html>
